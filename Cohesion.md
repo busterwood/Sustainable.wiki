@@ -12,4 +12,4 @@ What is the best grouping should be (cohesive)[https://en.wikipedia.org/wiki/Coh
 
 Studies have shown the first three are the best and the last two are worst.
 
-So why do we keep grouping things into "layers" (logical cohesion)?
+# So why do we keep grouping things into "layers" (logical cohesion)?
